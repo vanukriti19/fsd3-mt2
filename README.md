@@ -1,5 +1,6 @@
 # Campus Event Registration System
 
+Render link: https://fsd3-mt2-f4nt.onrender.com
 Full-stack MERN application built with React (Vite), Express, and MongoDB/Mongoose (`CampusEventDB`).
 
 ## Folder Structure
